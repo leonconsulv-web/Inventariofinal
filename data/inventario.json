@@ -7518,7 +7518,28 @@
             "bodega": 0
           },
           "M": {
-            "exhibido": 2,
+            "exhibido": 1,
+            "bodega": 0
+          },
+          "G": {
+            "exhibido": 0,
+            "bodega": 0
+          },
+          "XL": {
+            "exhibido": 0,
+            "bodega": 0
+          }
+        }
+      },
+      {
+        "color": "Abrigo Gris",
+        "stock": {
+          "CH": {
+            "exhibido": 0,
+            "bodega": 0
+          },
+          "M": {
+            "exhibido": 1,
             "bodega": 0
           },
           "G": {
@@ -7532,18 +7553,18 @@
         }
       },
       {
-        "color": "Gris",
+        "color": "Color #7",
         "stock": {
           "CH": {
             "exhibido": 0,
             "bodega": 0
           },
           "M": {
-            "exhibido": 1,
+            "exhibido": 0,
             "bodega": 0
           },
           "G": {
-            "exhibido": 1,
+            "exhibido": 0,
             "bodega": 0
           },
           "XL": {
