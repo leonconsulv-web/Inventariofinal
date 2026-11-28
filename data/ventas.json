@@ -12094,5 +12094,17 @@
     "precio_venta": 220.0,
     "categoria": "Camisas",
     "ubicacion_venta": "Vitrina"
+  },
+  {
+    "fecha": "2026-11-28 13:41:34",
+    "producto_id": "PROD_20260930_152442_284172",
+    "producto": "Gamusa",
+    "talla": "G",
+    "color": "Camel",
+    "cantidad": 1,
+    "precio_sugerido": 410.0,
+    "precio_venta": 430.0,
+    "categoria": "Chamarras",
+    "ubicacion_venta": "Vitrina"
   }
 ]
