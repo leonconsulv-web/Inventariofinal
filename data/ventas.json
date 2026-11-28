@@ -12154,5 +12154,17 @@
     "precio_venta": 199.0,
     "categoria": "Camisas",
     "ubicacion_venta": "Vitrina"
+  },
+  {
+    "fecha": "2026-11-28 14:40:17",
+    "producto_id": "PROD_20260801_223232_854995",
+    "producto": "Cuello redondo",
+    "talla": "G",
+    "color": "Perla",
+    "cantidad": 1,
+    "precio_sugerido": 339.0,
+    "precio_venta": 339.0,
+    "categoria": "Suéteres",
+    "ubicacion_venta": "Vitrina"
   }
 ]
