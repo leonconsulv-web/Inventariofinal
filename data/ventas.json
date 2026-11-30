@@ -12262,5 +12262,17 @@
     "precio_venta": 430.0,
     "categoria": "Chamarras",
     "ubicacion_venta": "Vitrina"
+  },
+  {
+    "fecha": "2026-11-30 14:52:30",
+    "producto_id": "PROD_20261126_165218_058934",
+    "producto": "Mezclilla con forro",
+    "talla": "G",
+    "color": "Gris",
+    "cantidad": 1,
+    "precio_sugerido": 0.0,
+    "precio_venta": 430.0,
+    "categoria": "Chamarras",
+    "ubicacion_venta": "Vitrina"
   }
 ]
