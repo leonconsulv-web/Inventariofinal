@@ -12190,5 +12190,17 @@
     "precio_venta": 530.0,
     "categoria": "Jeans",
     "ubicacion_venta": "Vitrina"
+  },
+  {
+    "fecha": "2026-11-30 14:36:17",
+    "producto_id": "PROD_20260801_214804_719643",
+    "producto": "🔄 Cambio de Color: Entregado (Confort (Azul claro / Talla 34)) ➔ Devuelto (Confort (Negro / Talla 34))",
+    "talla": "34",
+    "color": "Azul claro",
+    "cantidad": 1,
+    "precio_sugerido": 0.0,
+    "precio_venta": 0.0,
+    "categoria": "Jeans",
+    "ubicacion_venta": "Cambio sin costo ($0.00)"
   }
 ]
