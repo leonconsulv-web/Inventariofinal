@@ -12178,5 +12178,17 @@
     "precio_venta": 295.0,
     "categoria": "Chalecos",
     "ubicacion_venta": "Vitrina"
+  },
+  {
+    "fecha": "2026-11-30 14:34:40",
+    "producto_id": "PROD_20260801_214804_719643",
+    "producto": "Confort",
+    "talla": "34",
+    "color": "Azul medio",
+    "cantidad": 2,
+    "precio_sugerido": 550.0,
+    "precio_venta": 530.0,
+    "categoria": "Jeans",
+    "ubicacion_venta": "Vitrina"
   }
 ]
