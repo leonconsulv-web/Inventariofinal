@@ -268,5 +268,15 @@
     "abonado": 50.0,
     "restante": 195.0,
     "estado": "Pendiente"
+  },
+  {
+    "id": "AP_20261201_144336",
+    "fecha": "2026-12-01 14:43:36",
+    "cliente": "Hilario García ",
+    "concepto": "Cuello V (1 pza) - Petroleo - Talla G",
+    "total": 339.0,
+    "abonado": 139.0,
+    "restante": 200.0,
+    "estado": "Pendiente"
   }
 ]
