@@ -12442,5 +12442,17 @@
     "precio_venta": 445.0,
     "categoria": "Chamarras",
     "ubicacion_venta": "Vitrina"
+  },
+  {
+    "fecha": "2026-12-01 15:02:59",
+    "producto_id": "PROD_20261126_174024_725173",
+    "producto": "Chalecos",
+    "talla": "G",
+    "color": "Marino",
+    "cantidad": 1,
+    "precio_sugerido": 299.0,
+    "precio_venta": 299.0,
+    "categoria": "Chalecos",
+    "ubicacion_venta": "Vitrina"
   }
 ]
