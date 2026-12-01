@@ -288,5 +288,15 @@
     "abonado": 50.0,
     "restante": 380.0,
     "estado": "Pendiente"
+  },
+  {
+    "id": "AP_20261201_145306",
+    "fecha": "2026-12-01 14:53:06",
+    "cliente": "Claudia Molina ",
+    "concepto": "Ether (1 pza) - Negro - Talla M",
+    "total": 510.0,
+    "abonado": 50.0,
+    "restante": 460.0,
+    "estado": "Pendiente"
   }
 ]
