@@ -278,5 +278,15 @@
     "abonado": 139.0,
     "restante": 200.0,
     "estado": "Pendiente"
+  },
+  {
+    "id": "AP_20261201_145053",
+    "fecha": "2026-12-01 14:50:53",
+    "cliente": "Claudia Molina ",
+    "concepto": "Mezclilla con forro (1 pza) - Negro - Talla M",
+    "total": 430.0,
+    "abonado": 50.0,
+    "restante": 380.0,
+    "estado": "Pendiente"
   }
 ]
