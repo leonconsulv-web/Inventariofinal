@@ -12346,5 +12346,17 @@
     "precio_venta": 50.0,
     "categoria": "Apartados",
     "ubicacion_venta": "Anticipo (Restan $460.00)"
+  },
+  {
+    "fecha": "2026-12-01 14:54:13",
+    "producto_id": "PROD_20260930_152130_643823",
+    "producto": "Malboro",
+    "talla": "M",
+    "color": "Negro",
+    "cantidad": 1,
+    "precio_sugerido": 410.0,
+    "precio_venta": 400.0,
+    "categoria": "Chamarras",
+    "ubicacion_venta": "Vitrina"
   }
 ]
