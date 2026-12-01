@@ -205,9 +205,9 @@
     "cliente": "Beatriz Guevara ",
     "concepto": "Pants (1 pza) - Blanco - Talla G",
     "total": 210.0,
-    "abonado": 150.0,
-    "restante": 60.0,
-    "estado": "Pendiente"
+    "abonado": 210.0,
+    "restante": 0.0,
+    "estado": "Liquidado"
   },
   {
     "id": "AP_20261112_184901",
