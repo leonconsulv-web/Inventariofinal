@@ -12334,5 +12334,17 @@
     "precio_venta": 50.0,
     "categoria": "Apartados",
     "ubicacion_venta": "Anticipo (Restan $380.00)"
+  },
+  {
+    "fecha": "2026-12-01 14:53:06",
+    "producto_id": "AP_20261201_145306",
+    "producto": "📑 Anticipo Apartado: Ether (1 pza) - Negro - Talla M (Claudia Molina )",
+    "talla": "M",
+    "color": "Negro",
+    "cantidad": 1,
+    "precio_sugerido": 50.0,
+    "precio_venta": 50.0,
+    "categoria": "Apartados",
+    "ubicacion_venta": "Anticipo (Restan $460.00)"
   }
 ]
