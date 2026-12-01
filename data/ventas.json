@@ -12382,5 +12382,17 @@
     "precio_venta": 170.0,
     "categoria": "Playeras",
     "ubicacion_venta": "Vitrina"
+  },
+  {
+    "fecha": "2026-12-01 14:58:22",
+    "producto_id": "AP_20261104_131622",
+    "producto": "💵 Abono Apartado: Pants (1 pza) - Blanco - Talla M (Beatriz Guevara )",
+    "talla": "-",
+    "color": "-",
+    "cantidad": 1,
+    "precio_sugerido": 60.0,
+    "precio_venta": 60.0,
+    "categoria": "Apartados",
+    "ubicacion_venta": "Abono (Restan $0.00)"
   }
 ]
