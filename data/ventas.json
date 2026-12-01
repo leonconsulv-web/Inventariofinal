@@ -12322,5 +12322,17 @@
     "precio_venta": 139.0,
     "categoria": "Apartados",
     "ubicacion_venta": "Anticipo (Restan $200.00)"
+  },
+  {
+    "fecha": "2026-12-01 14:50:53",
+    "producto_id": "AP_20261201_145053",
+    "producto": "📑 Anticipo Apartado: Mezclilla con forro (1 pza) - Negro - Talla M (Claudia Molina )",
+    "talla": "M",
+    "color": "Negro",
+    "cantidad": 1,
+    "precio_sugerido": 50.0,
+    "precio_venta": 50.0,
+    "categoria": "Apartados",
+    "ubicacion_venta": "Anticipo (Restan $380.00)"
   }
 ]
