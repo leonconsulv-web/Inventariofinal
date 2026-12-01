@@ -12394,5 +12394,17 @@
     "precio_venta": 60.0,
     "categoria": "Apartados",
     "ubicacion_venta": "Abono (Restan $0.00)"
+  },
+  {
+    "fecha": "2026-12-01 14:58:47",
+    "producto_id": "AP_20261104_131644",
+    "producto": "💵 Abono Apartado: Pants (1 pza) - Blanco - Talla G (Beatriz Guevara )",
+    "talla": "-",
+    "color": "-",
+    "cantidad": 1,
+    "precio_sugerido": 60.0,
+    "precio_venta": 60.0,
+    "categoria": "Apartados",
+    "ubicacion_venta": "Abono (Restan $0.00)"
   }
 ]
