@@ -12430,5 +12430,17 @@
     "precio_venta": 275.0,
     "categoria": "Chamarras",
     "ubicacion_venta": "Vitrina"
+  },
+  {
+    "fecha": "2026-12-01 15:02:25",
+    "producto_id": "PROD_20260803_195153_924104",
+    "producto": "Calvin permeable XL",
+    "talla": "XG",
+    "color": "Azul marino",
+    "cantidad": 1,
+    "precio_sugerido": 459.0,
+    "precio_venta": 445.0,
+    "categoria": "Chamarras",
+    "ubicacion_venta": "Vitrina"
   }
 ]
