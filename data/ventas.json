@@ -12310,5 +12310,17 @@
     "precio_venta": 400.0,
     "categoria": "Chamarras",
     "ubicacion_venta": "Vitrina"
+  },
+  {
+    "fecha": "2026-12-01 14:43:36",
+    "producto_id": "AP_20261201_144336",
+    "producto": "📑 Anticipo Apartado: Cuello V (1 pza) - Petroleo - Talla G (Hilario García )",
+    "talla": "G",
+    "color": "Petroleo",
+    "cantidad": 1,
+    "precio_sugerido": 139.0,
+    "precio_venta": 139.0,
+    "categoria": "Apartados",
+    "ubicacion_venta": "Anticipo (Restan $200.00)"
   }
 ]
