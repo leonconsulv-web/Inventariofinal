@@ -8635,7 +8635,7 @@
         }
       },
       {
-        "color": "Color #5",
+        "color": "Negro",
         "stock": {
           "S": {
             "exhibido": 0,
@@ -8646,7 +8646,7 @@
             "bodega": 0
           },
           "G": {
-            "exhibido": 0,
+            "exhibido": 1,
             "bodega": 0
           },
           "XG": {
