@@ -6332,7 +6332,16 @@
         }
       },
       {
-        "color": "Color #3",
+        "color": "Negro",
+        "stock": {
+          "XG": {
+            "exhibido": 1,
+            "bodega": 0
+          }
+        }
+      },
+      {
+        "color": "Color #4",
         "stock": {
           "XG": {
             "exhibido": 0,
