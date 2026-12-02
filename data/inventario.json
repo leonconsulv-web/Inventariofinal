@@ -6326,6 +6326,15 @@
         "color": "Azul marino",
         "stock": {
           "XG": {
+            "exhibido": 1,
+            "bodega": 0
+          }
+        }
+      },
+      {
+        "color": "Color #3",
+        "stock": {
+          "XG": {
             "exhibido": 0,
             "bodega": 0
           }
