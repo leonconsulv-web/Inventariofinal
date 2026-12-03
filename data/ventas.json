@@ -12550,5 +12550,17 @@
     "precio_venta": 200.0,
     "categoria": "Apartados",
     "ubicacion_venta": "Abono (Restan $0.00)"
+  },
+  {
+    "fecha": "2026-12-02 18:05:02",
+    "producto_id": "PROD_20260801_223232_854995",
+    "producto": "Cuello redondo",
+    "talla": "M",
+    "color": "Café ",
+    "cantidad": 1,
+    "precio_sugerido": 339.0,
+    "precio_venta": 339.0,
+    "categoria": "Suéteres",
+    "ubicacion_venta": "Vitrina"
   }
 ]
