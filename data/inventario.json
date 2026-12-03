@@ -2569,7 +2569,7 @@
         "color": "Oxford oscuro",
         "stock": {
           "28": {
-            "exhibido": 0,
+            "exhibido": 1,
             "bodega": 0
           }
         }
