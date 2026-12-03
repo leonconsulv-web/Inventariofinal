@@ -12538,5 +12538,17 @@
     "precio_venta": 269.0,
     "categoria": "Pantalones de vestir",
     "ubicacion_venta": "Vitrina"
+  },
+  {
+    "fecha": "2026-12-02 18:03:56",
+    "producto_id": "AP_20261201_144336",
+    "producto": "💵 Abono Apartado: Cuello V (1 pza) - Petroleo - Talla G (Hilario García )",
+    "talla": "-",
+    "color": "-",
+    "cantidad": 1,
+    "precio_sugerido": 200.0,
+    "precio_venta": 200.0,
+    "categoria": "Apartados",
+    "ubicacion_venta": "Abono (Restan $0.00)"
   }
 ]
