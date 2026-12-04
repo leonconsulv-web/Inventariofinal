@@ -12670,5 +12670,17 @@
     "precio_venta": 195.0,
     "categoria": "Apartados",
     "ubicacion_venta": "Abono (Restan $0.00)"
+  },
+  {
+    "fecha": "2026-12-03 18:50:16",
+    "producto_id": "AP_20261024_101331",
+    "producto": "💵 Abono Apartado: Medio cierre (1 pza) - Petróleo  - Talla M (Magdaleno Morales )",
+    "talla": "-",
+    "color": "-",
+    "cantidad": 1,
+    "precio_sugerido": 139.0,
+    "precio_venta": 139.0,
+    "categoria": "Apartados",
+    "ubicacion_venta": "Abono (Restan $0.00)"
   }
 ]
