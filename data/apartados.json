@@ -255,8 +255,8 @@
     "cliente": "Lázaro Pérez ",
     "concepto": "Waffle (1 pza) - Azul cielo - Talla XL",
     "total": 220.0,
-    "abonado": 50.0,
-    "restante": 170.0,
+    "abonado": 100.0,
+    "restante": 120.0,
     "estado": "Pendiente"
   },
   {
