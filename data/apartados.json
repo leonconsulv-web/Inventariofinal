@@ -155,9 +155,9 @@
     "cliente": "Magdaleno morales",
     "concepto": "Sin botón (1 pza) - Arena - Talla G",
     "total": 295.0,
-    "abonado": 100.0,
-    "restante": 195.0,
-    "estado": "Pendiente"
+    "abonado": 295.0,
+    "restante": 0.0,
+    "estado": "Liquidado"
   },
   {
     "id": "AP_20261024_101331",
