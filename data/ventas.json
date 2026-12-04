@@ -12826,5 +12826,17 @@
     "precio_venta": 135.0,
     "categoria": "Playeras",
     "ubicacion_venta": "Vitrina"
+  },
+  {
+    "fecha": "2026-12-03 19:41:04",
+    "producto_id": "PROD_20260731_184657_367258",
+    "producto": "🔄 Cambio de Color: Entregado (Polo (Negro / Talla M)) ➔ Devuelto (Polo (Verde militar / Talla M))",
+    "talla": "M",
+    "color": "Negro",
+    "cantidad": 1,
+    "precio_sugerido": 0.0,
+    "precio_venta": 0.0,
+    "categoria": "Playeras",
+    "ubicacion_venta": "Cambio sin costo ($0.00)"
   }
 ]
