@@ -215,9 +215,9 @@
     "cliente": "Pilar de Jesús ",
     "concepto": "Cuello redondo (1 pza) - Arena - Talla M",
     "total": 339.0,
-    "abonado": 230.0,
-    "restante": 109.0,
-    "estado": "Pendiente"
+    "abonado": 339.0,
+    "restante": 0.0,
+    "estado": "Liquidado"
   },
   {
     "id": "AP_20261116_181531",
