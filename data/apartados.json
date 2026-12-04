@@ -165,9 +165,9 @@
     "cliente": "Magdaleno Morales ",
     "concepto": "Medio cierre (1 pza) - Petróleo  - Talla M",
     "total": 339.0,
-    "abonado": 200.0,
-    "restante": 139.0,
-    "estado": "Pendiente"
+    "abonado": 339.0,
+    "restante": 0.0,
+    "estado": "Liquidado"
   },
   {
     "id": "AP_20261101_184934",
