@@ -12646,5 +12646,17 @@
     "precio_venta": 50.0,
     "categoria": "Apartados",
     "ubicacion_venta": "Abono (Restan $120.00)"
+  },
+  {
+    "fecha": "2026-12-03 18:48:02",
+    "producto_id": "AP_20261112_184901",
+    "producto": "💵 Abono Apartado: Cuello redondo (1 pza) - Arena - Talla M (Pilar de Jesús )",
+    "talla": "-",
+    "color": "-",
+    "cantidad": 1,
+    "precio_sugerido": 109.0,
+    "precio_venta": 109.0,
+    "categoria": "Apartados",
+    "ubicacion_venta": "Abono (Restan $0.00)"
   }
 ]
