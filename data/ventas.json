@@ -12658,5 +12658,17 @@
     "precio_venta": 109.0,
     "categoria": "Apartados",
     "ubicacion_venta": "Abono (Restan $0.00)"
+  },
+  {
+    "fecha": "2026-12-03 18:49:20",
+    "producto_id": "AP_20261020_200642",
+    "producto": "💵 Abono Apartado: Sin botón (1 pza) - Arena - Talla G (Magdaleno morales)",
+    "talla": "-",
+    "color": "-",
+    "cantidad": 1,
+    "precio_sugerido": 195.0,
+    "precio_venta": 195.0,
+    "categoria": "Apartados",
+    "ubicacion_venta": "Abono (Restan $0.00)"
   }
 ]
