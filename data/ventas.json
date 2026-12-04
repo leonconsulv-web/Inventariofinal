@@ -12742,5 +12742,17 @@
     "precio_venta": 220.0,
     "categoria": "Pantalones de vestir",
     "ubicacion_venta": "Vitrina"
+  },
+  {
+    "fecha": "2026-12-03 18:55:38",
+    "producto_id": "PROD_20260801_064022_046291",
+    "producto": "T28",
+    "talla": "28",
+    "color": "Gris medio",
+    "cantidad": 2,
+    "precio_sugerido": 440.0,
+    "precio_venta": 440.0,
+    "categoria": "Pantalones de vestir",
+    "ubicacion_venta": "Vitrina"
   }
 ]
