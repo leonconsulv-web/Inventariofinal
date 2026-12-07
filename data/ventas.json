@@ -13138,5 +13138,17 @@
     "precio_venta": 200.0,
     "categoria": "Pants",
     "ubicacion_venta": "Vitrina"
+  },
+  {
+    "fecha": "2026-12-07 14:20:16",
+    "producto_id": "PROD_20260801_062018_927740",
+    "producto": "Deportiva",
+    "talla": "CH",
+    "color": "Azul marino ",
+    "cantidad": 1,
+    "precio_sugerido": 139.0,
+    "precio_venta": 125.0,
+    "categoria": "Playeras",
+    "ubicacion_venta": "Vitrina"
   }
 ]
