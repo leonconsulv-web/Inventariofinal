@@ -13042,5 +13042,17 @@
     "precio_venta": 315.0,
     "categoria": "Suéteres",
     "ubicacion_venta": "Vitrina"
+  },
+  {
+    "fecha": "2026-12-07 14:14:57",
+    "producto_id": "PROD_20260801_224121_661789",
+    "producto": "Medio cierre",
+    "talla": "G",
+    "color": "Petróleo ",
+    "cantidad": 1,
+    "precio_sugerido": 339.0,
+    "precio_venta": 315.0,
+    "categoria": "Suéteres",
+    "ubicacion_venta": "Vitrina"
   }
 ]
