@@ -13162,5 +13162,17 @@
     "precio_venta": 780.0,
     "categoria": "Jeans",
     "ubicacion_venta": "Vitrina"
+  },
+  {
+    "fecha": "2026-12-07 14:23:01",
+    "producto_id": "AP_20261122_140036",
+    "producto": "💵 Abono Apartado: Ether (1 pza) - Negro - Talla G (Daniel Galán )",
+    "talla": "-",
+    "color": "-",
+    "cantidad": 1,
+    "precio_sugerido": 249.0,
+    "precio_venta": 249.0,
+    "categoria": "Apartados",
+    "ubicacion_venta": "Abono (Restan $0.00)"
   }
 ]
