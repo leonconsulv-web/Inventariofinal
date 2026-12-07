@@ -13150,5 +13150,17 @@
     "precio_venta": 125.0,
     "categoria": "Playeras",
     "ubicacion_venta": "Vitrina"
+  },
+  {
+    "fecha": "2026-12-07 14:21:28",
+    "producto_id": "PROD_20260801_214804_719643",
+    "producto": "Confort",
+    "talla": "32",
+    "color": "Azul medio",
+    "cantidad": 3,
+    "precio_sugerido": 825.0,
+    "precio_venta": 780.0,
+    "categoria": "Jeans",
+    "ubicacion_venta": "Vitrina"
   }
 ]
