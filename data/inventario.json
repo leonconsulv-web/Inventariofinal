@@ -2764,7 +2764,7 @@
         "color": "Casimir ($269)",
         "stock": {
           "32": {
-            "exhibido": 1,
+            "exhibido": 2,
             "bodega": 0
           }
         }
@@ -2872,7 +2872,7 @@
         "color": "Cocoa",
         "stock": {
           "32": {
-            "exhibido": 2,
+            "exhibido": 1,
             "bodega": 0
           }
         }
