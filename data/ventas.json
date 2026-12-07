@@ -12850,5 +12850,17 @@
     "precio_venta": 100.0,
     "categoria": "Jeans",
     "ubicacion_venta": "Vitrina"
+  },
+  {
+    "fecha": "2026-12-07 13:41:47",
+    "producto_id": "AP_20261119_184814",
+    "producto": "💵 Abono Apartado: Sin botón (1 pza) - Chocolate oscuro - Talla G (Pablo Martínez )",
+    "talla": "-",
+    "color": "-",
+    "cantidad": 1,
+    "precio_sugerido": 100.0,
+    "precio_venta": 100.0,
+    "categoria": "Apartados",
+    "ubicacion_venta": "Abono (Restan $145.00)"
   }
 ]
