@@ -13066,5 +13066,17 @@
     "precio_venta": 325.0,
     "categoria": "Suéteres",
     "ubicacion_venta": "Vitrina"
+  },
+  {
+    "fecha": "2026-12-07 14:16:32",
+    "producto_id": "PROD_20261126_165218_058934",
+    "producto": "Mezclilla con forro",
+    "talla": "M",
+    "color": "Gris",
+    "cantidad": 1,
+    "precio_sugerido": 0.0,
+    "precio_venta": 420.0,
+    "categoria": "Chamarras",
+    "ubicacion_venta": "Vitrina"
   }
 ]
