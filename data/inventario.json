@@ -6789,10 +6789,10 @@
         }
       },
       {
-        "color": "Color #4",
+        "color": "Gris ",
         "stock": {
           "CH": {
-            "exhibido": 0,
+            "exhibido": 1,
             "bodega": 0
           },
           "M": {
