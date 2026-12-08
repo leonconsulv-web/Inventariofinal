@@ -6319,7 +6319,24 @@
         }
       },
       {
-        "color": "Color #8",
+        "color": "Beige",
+        "stock": {
+          "S": {
+            "exhibido": 0,
+            "bodega": 0
+          },
+          "M": {
+            "exhibido": 1,
+            "bodega": 0
+          },
+          "G": {
+            "exhibido": 0,
+            "bodega": 0
+          }
+        }
+      },
+      {
+        "color": "Color #9",
         "stock": {
           "S": {
             "exhibido": 0,
