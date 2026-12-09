@@ -13426,5 +13426,17 @@
     "precio_venta": 350.0,
     "categoria": "Suéteres",
     "ubicacion_venta": "Vitrina"
+  },
+  {
+    "fecha": "2026-12-08 18:40:30",
+    "producto_id": "AP_20261201_145053",
+    "producto": "💵 Abono Apartado: Mezclilla con forro (1 pza) - Negro - Talla M (Claudia Molina )",
+    "talla": "-",
+    "color": "-",
+    "cantidad": 1,
+    "precio_sugerido": 100.0,
+    "precio_venta": 100.0,
+    "categoria": "Apartados",
+    "ubicacion_venta": "Abono (Restan $280.00)"
   }
 ]
