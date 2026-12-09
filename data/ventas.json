@@ -13510,5 +13510,17 @@
     "precio_venta": 220.0,
     "categoria": "Pantalones de vestir",
     "ubicacion_venta": "Vitrina"
+  },
+  {
+    "fecha": "2026-12-08 18:49:07",
+    "producto_id": "AP_20261123_203129",
+    "producto": "💵 Abono Apartado: Vaquero (1 pza) - Azul oscuro  - Talla 34 (Evelia Lozano )",
+    "talla": "-",
+    "color": "-",
+    "cantidad": 1,
+    "precio_sugerido": 100.0,
+    "precio_venta": 100.0,
+    "categoria": "Apartados",
+    "ubicacion_venta": "Abono (Restan $95.00)"
   }
 ]
