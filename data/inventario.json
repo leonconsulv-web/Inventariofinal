@@ -8000,7 +8000,7 @@
   {
     "ID": "PROD_20260930_152442_284172",
     "Categoria": "Chamarras",
-    "Producto": "Gamusa",
+    "Producto": "Calvin Gamusa",
     "Precio_Sugerido": 410.0,
     "Precio_Venta": 0.0,
     "Tallas": [
@@ -8085,7 +8085,7 @@
             "bodega": 0
           },
           "G": {
-            "exhibido": 0,
+            "exhibido": 1,
             "bodega": 0
           },
           "XG": {
