@@ -5457,7 +5457,7 @@
         "color": "Gris medio",
         "stock": {
           "M": {
-            "exhibido": 2,
+            "exhibido": 3,
             "bodega": 0
           },
           "G": {
@@ -5491,7 +5491,7 @@
         "color": "Azul marino",
         "stock": {
           "M": {
-            "exhibido": 0,
+            "exhibido": 1,
             "bodega": 0
           },
           "G": {
@@ -5559,7 +5559,7 @@
         "color": "Negro",
         "stock": {
           "M": {
-            "exhibido": 0,
+            "exhibido": 1,
             "bodega": 0
           },
           "G": {
@@ -5644,7 +5644,7 @@
         "color": "Petróleo ",
         "stock": {
           "M": {
-            "exhibido": 0,
+            "exhibido": 1,
             "bodega": 0
           },
           "G": {
