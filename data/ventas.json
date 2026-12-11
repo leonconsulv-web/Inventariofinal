@@ -13594,5 +13594,17 @@
     "precio_venta": 330.0,
     "categoria": "Suéteres",
     "ubicacion_venta": "Vitrina"
+  },
+  {
+    "fecha": "2026-12-11 16:27:52",
+    "producto_id": "AP_20261211_162752",
+    "producto": "📑 Anticipo Apartado: Jogger (2 pza) - Camuflaje - Talla 28 (Dulce)",
+    "talla": "28",
+    "color": "Camuflaje",
+    "cantidad": 2,
+    "precio_sugerido": 100.0,
+    "precio_venta": 100.0,
+    "categoria": "Apartados",
+    "ubicacion_venta": "Anticipo (Restan $200.00)"
   }
 ]
