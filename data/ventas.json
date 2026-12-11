@@ -13870,5 +13870,17 @@
     "precio_venta": 410.0,
     "categoria": "Chamarras",
     "ubicacion_venta": "Vitrina"
+  },
+  {
+    "fecha": "2026-12-11 17:12:15",
+    "producto_id": "PROD_20260930_152130_643823",
+    "producto": "🔄 Cambio de Producto: Entregado (Malboro (Negro / Talla G)) ➔ Devuelto (Pacorro gamusa  (Negro / Talla UNITALLA))",
+    "talla": "G",
+    "color": "Negro",
+    "cantidad": 1,
+    "precio_sugerido": 410.0,
+    "precio_venta": 410.0,
+    "categoria": "Chamarras",
+    "ubicacion_venta": "Diferencia: $410.00"
   }
 ]
