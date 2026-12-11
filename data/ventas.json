@@ -13834,5 +13834,17 @@
     "precio_venta": 220.0,
     "categoria": "Camisas",
     "ubicacion_venta": "Vitrina"
+  },
+  {
+    "fecha": "2026-12-11 16:58:18",
+    "producto_id": "PROD_20260801_172745_325610",
+    "producto": "🔄 Cambio de Producto: Entregado (T38 (Casimir ($289) / Talla 38)) ➔ Devuelto (T36 (Casimir ($269) / Talla 36))",
+    "talla": "38",
+    "color": "Casimir ($289)",
+    "cantidad": 1,
+    "precio_sugerido": 10.0,
+    "precio_venta": 30.0,
+    "categoria": "Pantalones de vestir",
+    "ubicacion_venta": "Diferencia: $30.00"
   }
 ]
