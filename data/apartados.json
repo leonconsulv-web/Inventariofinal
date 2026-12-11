@@ -308,5 +308,15 @@
     "abonado": 50.0,
     "restante": 395.0,
     "estado": "Pendiente"
+  },
+  {
+    "id": "AP_20261211_162752",
+    "fecha": "2026-12-11 16:27:52",
+    "cliente": "Dulce",
+    "concepto": "Jogger (2 pza) - Camuflaje - Talla 28",
+    "total": 300.0,
+    "abonado": 100.0,
+    "restante": 200.0,
+    "estado": "Pendiente"
   }
 ]
