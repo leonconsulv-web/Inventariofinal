@@ -298,5 +298,15 @@
     "abonado": 50.0,
     "restante": 460.0,
     "estado": "Pendiente"
+  },
+  {
+    "id": "AP_20261210_182452",
+    "fecha": "2026-12-10 18:24:52",
+    "cliente": "Leonardo Espinoza",
+    "concepto": "Mezclilla con forro (1 pza) - Gris - Talla G",
+    "total": 445.0,
+    "abonado": 50.0,
+    "restante": 395.0,
+    "estado": "Pendiente"
   }
 ]
