@@ -13666,5 +13666,17 @@
     "precio_venta": 349.0,
     "categoria": "Chalecos",
     "ubicacion_venta": "Vitrina"
+  },
+  {
+    "fecha": "2026-12-11 16:34:00",
+    "producto_id": "PROD_20260801_223232_854995",
+    "producto": "Cuello redondo",
+    "talla": "M",
+    "color": "Perla",
+    "cantidad": 1,
+    "precio_sugerido": 339.0,
+    "precio_venta": 339.0,
+    "categoria": "Suéteres",
+    "ubicacion_venta": "Vitrina"
   }
 ]
