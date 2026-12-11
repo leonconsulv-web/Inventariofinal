@@ -8487,7 +8487,7 @@
         "color": "Negro",
         "stock": {
           "UNITALLA": {
-            "exhibido": 1,
+            "exhibido": 0,
             "bodega": 0
           }
         }
