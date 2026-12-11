@@ -13522,5 +13522,17 @@
     "precio_venta": 100.0,
     "categoria": "Apartados",
     "ubicacion_venta": "Abono (Restan $95.00)"
+  },
+  {
+    "fecha": "2026-12-10 18:24:52",
+    "producto_id": "AP_20261210_182452",
+    "producto": "📑 Anticipo Apartado: Mezclilla con forro (1 pza) - Gris - Talla G (Leonardo Espinoza)",
+    "talla": "G",
+    "color": "Gris",
+    "cantidad": 1,
+    "precio_sugerido": 50.0,
+    "precio_venta": 50.0,
+    "categoria": "Apartados",
+    "ubicacion_venta": "Anticipo (Restan $395.00)"
   }
 ]
