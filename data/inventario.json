@@ -8841,5 +8841,35 @@
         }
       }
     ]
+  },
+  {
+    "ID": "PROD_20261212_175432_636055",
+    "Categoria": "Chamarras",
+    "Producto": "Pacorro brillosas ",
+    "Precio_Sugerido": 389.0,
+    "Precio_Venta": 389.0,
+    "Tallas": [
+      "UNITALLA"
+    ],
+    "Variantes": [
+      {
+        "color": "Roja ",
+        "stock": {
+          "UNITALLA": {
+            "exhibido": 1,
+            "bodega": 0
+          }
+        }
+      },
+      {
+        "color": "Negra",
+        "stock": {
+          "UNITALLA": {
+            "exhibido": 1,
+            "bodega": 0
+          }
+        }
+      }
+    ]
   }
 ]
