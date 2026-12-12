@@ -318,5 +318,15 @@
     "abonado": 100.0,
     "restante": 200.0,
     "estado": "Pendiente"
+  },
+  {
+    "id": "AP_20261211_191444",
+    "fecha": "2026-12-11 19:14:44",
+    "cliente": "José Manuel Campos Carrera",
+    "concepto": "Sin botón (1 pza) - Negro - Talla G",
+    "total": 295.0,
+    "abonado": 100.0,
+    "restante": 195.0,
+    "estado": "Pendiente"
   }
 ]
