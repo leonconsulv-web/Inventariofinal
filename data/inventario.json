@@ -2983,7 +2983,7 @@
         "color": "Gris medio",
         "stock": {
           "34": {
-            "exhibido": 3,
+            "exhibido": 4,
             "bodega": 0
           }
         }
@@ -3055,7 +3055,7 @@
         "color": "Oxford",
         "stock": {
           "34": {
-            "exhibido": 0,
+            "exhibido": 1,
             "bodega": 0
           }
         }
