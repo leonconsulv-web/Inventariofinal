@@ -13918,5 +13918,17 @@
     "precio_venta": 135.0,
     "categoria": "Playeras",
     "ubicacion_venta": "Vitrina"
+  },
+  {
+    "fecha": "2026-12-11 19:13:16",
+    "producto_id": "PROD_20260801_063347_259013",
+    "producto": "Hugo boss",
+    "talla": "G",
+    "color": "Varios",
+    "cantidad": 1,
+    "precio_sugerido": 365.0,
+    "precio_venta": 330.0,
+    "categoria": "Playeras",
+    "ubicacion_venta": "Vitrina"
   }
 ]
