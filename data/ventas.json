@@ -13930,5 +13930,17 @@
     "precio_venta": 330.0,
     "categoria": "Playeras",
     "ubicacion_venta": "Vitrina"
+  },
+  {
+    "fecha": "2026-12-11 19:14:44",
+    "producto_id": "AP_20261211_191444",
+    "producto": "📑 Anticipo Apartado: Sin botón (1 pza) - Negro - Talla G (José Manuel Campos Carrera)",
+    "talla": "G",
+    "color": "Negro",
+    "cantidad": 1,
+    "precio_sugerido": 100.0,
+    "precio_venta": 100.0,
+    "categoria": "Apartados",
+    "ubicacion_venta": "Anticipo (Restan $195.00)"
   }
 ]
