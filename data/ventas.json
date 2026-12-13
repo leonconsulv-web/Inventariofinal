@@ -14050,5 +14050,17 @@
     "precio_venta": 410.0,
     "categoria": "Chamarras",
     "ubicacion_venta": "Vitrina"
+  },
+  {
+    "fecha": "2026-12-12 20:17:16",
+    "producto_id": "AP_20261212_201716",
+    "producto": "📑 Anticipo Apartado: Pacorro chamarra (1 pza) - Abrigo Negro  - Talla G (Uriel Flores )",
+    "talla": "G",
+    "color": "Abrigo Negro ",
+    "cantidad": 1,
+    "precio_sugerido": 50.0,
+    "precio_venta": 50.0,
+    "categoria": "Apartados",
+    "ubicacion_venta": "Anticipo (Restan $340.00)"
   }
 ]
