@@ -14062,5 +14062,17 @@
     "precio_venta": 50.0,
     "categoria": "Apartados",
     "ubicacion_venta": "Anticipo (Restan $340.00)"
+  },
+  {
+    "fecha": "2026-12-12 20:19:02",
+    "producto_id": "PROD_20260801_060159_648400",
+    "producto": "De vestir todas",
+    "talla": "G",
+    "color": "Rayada ",
+    "cantidad": 1,
+    "precio_sugerido": 169.0,
+    "precio_venta": 100.0,
+    "categoria": "Playeras",
+    "ubicacion_venta": "Vitrina"
   }
 ]
