@@ -328,5 +328,15 @@
     "abonado": 100.0,
     "restante": 195.0,
     "estado": "Pendiente"
+  },
+  {
+    "id": "AP_20261212_201716",
+    "fecha": "2026-12-12 20:17:16",
+    "cliente": "Uriel Flores ",
+    "concepto": "Pacorro chamarra (1 pza) - Abrigo Negro  - Talla G",
+    "total": 390.0,
+    "abonado": 50.0,
+    "restante": 340.0,
+    "estado": "Pendiente"
   }
 ]
