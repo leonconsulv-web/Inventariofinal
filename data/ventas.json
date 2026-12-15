@@ -14254,5 +14254,17 @@
     "precio_venta": 0.0,
     "categoria": "Camisas",
     "ubicacion_venta": "Cambio sin costo ($0.00)"
+  },
+  {
+    "fecha": "2026-12-15 14:34:10",
+    "producto_id": "PROD_20260801_065749_649710",
+    "producto": "🔄 Cambio de Producto: Entregado (T34 (Café  / Talla 34)) ➔ Devuelto (T32 (Chocolate oscuro / Talla 32))",
+    "talla": "34",
+    "color": "Café ",
+    "cantidad": 1,
+    "precio_sugerido": 0.0,
+    "precio_venta": 0.0,
+    "categoria": "Pantalones de vestir",
+    "ubicacion_venta": "Cambio sin costo ($0.00)"
   }
 ]
