@@ -14230,5 +14230,17 @@
     "precio_venta": 95.0,
     "categoria": "Apartados",
     "ubicacion_venta": "Abono (Restan $0.00)"
+  },
+  {
+    "fecha": "2026-12-15 14:21:46",
+    "producto_id": "AP_20261210_182452",
+    "producto": "💵 Abono Apartado: Mezclilla con forro (1 pza) - Gris - Talla G (Leonardo Espinoza)",
+    "talla": "-",
+    "color": "-",
+    "cantidad": 1,
+    "precio_sugerido": 100.0,
+    "precio_venta": 100.0,
+    "categoria": "Apartados",
+    "ubicacion_venta": "Abono (Restan $295.00)"
   }
 ]
