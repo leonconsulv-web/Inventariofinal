@@ -265,9 +265,9 @@
     "cliente": "Evelia Lozano ",
     "concepto": "Vaquero (1 pza) - Azul oscuro  - Talla 34",
     "total": 245.0,
-    "abonado": 150.0,
-    "restante": 95.0,
-    "estado": "Pendiente"
+    "abonado": 245.0,
+    "restante": 0.0,
+    "estado": "Liquidado"
   },
   {
     "id": "AP_20261201_144336",
