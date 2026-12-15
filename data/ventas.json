@@ -14290,5 +14290,17 @@
     "precio_venta": 250.0,
     "categoria": "Camisas",
     "ubicacion_venta": "Vitrina"
+  },
+  {
+    "fecha": "2026-12-15 14:37:43",
+    "producto_id": "AP_20261122_142003",
+    "producto": "💵 Abono Apartado: Waffle (1 pza) - Azul cielo - Talla XL (Lázaro Pérez )",
+    "talla": "-",
+    "color": "-",
+    "cantidad": 1,
+    "precio_sugerido": 120.0,
+    "precio_venta": 120.0,
+    "categoria": "Apartados",
+    "ubicacion_venta": "Abono (Restan $0.00)"
   }
 ]
