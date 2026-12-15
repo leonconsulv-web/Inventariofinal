@@ -14170,5 +14170,17 @@
     "precio_venta": 280.0,
     "categoria": "Chalecos",
     "ubicacion_venta": "Vitrina"
+  },
+  {
+    "fecha": "2026-12-15 13:57:35",
+    "producto_id": "AP_20261215_135735",
+    "producto": "📑 Anticipo Apartado: Waffle (1 pza) - Beige - Talla CH (Eva severiano)",
+    "talla": "CH",
+    "color": "Beige",
+    "cantidad": 1,
+    "precio_sugerido": 100.0,
+    "precio_venta": 100.0,
+    "categoria": "Apartados",
+    "ubicacion_venta": "Anticipo (Restan $120.00)"
   }
 ]
