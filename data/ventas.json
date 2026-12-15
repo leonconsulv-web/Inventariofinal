@@ -14194,5 +14194,17 @@
     "precio_venta": 275.0,
     "categoria": "Chamarras",
     "ubicacion_venta": "Vitrina"
+  },
+  {
+    "fecha": "2026-12-15 13:59:35",
+    "producto_id": "PROD_20260801_060159_648400",
+    "producto": "De vestir todas",
+    "talla": "M",
+    "color": "Rayada ",
+    "cantidad": 1,
+    "precio_sugerido": 169.0,
+    "precio_venta": 100.0,
+    "categoria": "Playeras",
+    "ubicacion_venta": "Vitrina"
   }
 ]
