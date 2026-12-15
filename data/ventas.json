@@ -14362,5 +14362,17 @@
     "precio_venta": 50.0,
     "categoria": "Apartados",
     "ubicacion_venta": "Anticipo (Restan $395.00)"
+  },
+  {
+    "fecha": "2026-12-15 14:44:53",
+    "producto_id": "AP_20261215_135735",
+    "producto": "💵 Abono Apartado: Waffle (1 pza) - Beige - Talla CH (Eva severiano)",
+    "talla": "-",
+    "color": "-",
+    "cantidad": 1,
+    "precio_sugerido": 120.0,
+    "precio_venta": 120.0,
+    "categoria": "Apartados",
+    "ubicacion_venta": "Abono (Restan $0.00)"
   }
 ]
