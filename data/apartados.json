@@ -348,5 +348,15 @@
     "abonado": 100.0,
     "restante": 120.0,
     "estado": "Pendiente"
+  },
+  {
+    "id": "AP_20261215_144353",
+    "fecha": "2026-12-15 14:43:53",
+    "cliente": "Isabel Juárez ",
+    "concepto": "Mezclilla con forro (1 pza) - Azul - Talla G",
+    "total": 445.0,
+    "abonado": 50.0,
+    "restante": 395.0,
+    "estado": "Pendiente"
   }
 ]
