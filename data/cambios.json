@@ -369,5 +369,12 @@
     "entregado": "T34 (Café  / Talla 34)",
     "diferencia": 0.0,
     "motivo": "Color y talla"
+  },
+  {
+    "fecha": "2026-12-15 14:36:02",
+    "devuelto": "Waffle (Negro / Talla CH)",
+    "entregado": "Waffle (Negro / Talla M)",
+    "diferencia": 0.0,
+    "motivo": " talla"
   }
 ]
