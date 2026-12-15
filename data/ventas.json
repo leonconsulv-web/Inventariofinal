@@ -14242,5 +14242,17 @@
     "precio_venta": 100.0,
     "categoria": "Apartados",
     "ubicacion_venta": "Abono (Restan $295.00)"
+  },
+  {
+    "fecha": "2026-12-15 14:31:00",
+    "producto_id": "PROD_20260801_051906_646266",
+    "producto": "🔄 Cambio de Talla/Color: Entregado (Waffle (Beige / Talla XL)) ➔ Devuelto (Waffle (Perla / Talla G))",
+    "talla": "XL",
+    "color": "Beige",
+    "cantidad": 1,
+    "precio_sugerido": 0.0,
+    "precio_venta": 0.0,
+    "categoria": "Camisas",
+    "ubicacion_venta": "Cambio sin costo ($0.00)"
   }
 ]
