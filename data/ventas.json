@@ -14350,5 +14350,17 @@
     "precio_venta": 199.0,
     "categoria": "Camisas",
     "ubicacion_venta": "Vitrina"
+  },
+  {
+    "fecha": "2026-12-15 14:43:53",
+    "producto_id": "AP_20261215_144353",
+    "producto": "📑 Anticipo Apartado: Mezclilla con forro (1 pza) - Azul - Talla G (Isabel Juárez )",
+    "talla": "G",
+    "color": "Azul",
+    "cantidad": 1,
+    "precio_sugerido": 50.0,
+    "precio_venta": 50.0,
+    "categoria": "Apartados",
+    "ubicacion_venta": "Anticipo (Restan $395.00)"
   }
 ]
