@@ -338,5 +338,15 @@
     "abonado": 50.0,
     "restante": 340.0,
     "estado": "Pendiente"
+  },
+  {
+    "id": "AP_20261215_135735",
+    "fecha": "2026-12-15 13:57:35",
+    "cliente": "Eva severiano",
+    "concepto": "Waffle (1 pza) - Beige - Talla CH",
+    "total": 220.0,
+    "abonado": 100.0,
+    "restante": 120.0,
+    "estado": "Pendiente"
   }
 ]
