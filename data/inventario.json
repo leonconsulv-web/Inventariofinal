@@ -2593,10 +2593,10 @@
         }
       },
       {
-        "color": "Color #9",
+        "color": "Cocoa",
         "stock": {
           "28": {
-            "exhibido": 0,
+            "exhibido": 1,
             "bodega": 0
           }
         }
