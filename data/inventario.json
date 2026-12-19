@@ -2662,7 +2662,7 @@
         "color": "Arena",
         "stock": {
           "30": {
-            "exhibido": 1,
+            "exhibido": 2,
             "bodega": 0
           }
         }
@@ -2743,7 +2743,7 @@
         "color": "Cemento ",
         "stock": {
           "30": {
-            "exhibido": 1,
+            "exhibido": 2,
             "bodega": 0
           }
         }
