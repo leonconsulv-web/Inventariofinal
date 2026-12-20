@@ -14482,5 +14482,17 @@
     "precio_venta": 10.0,
     "categoria": "Pantalones de vestir",
     "ubicacion_venta": "Diferencia: $10.00"
+  },
+  {
+    "fecha": "2026-12-19 20:09:00",
+    "producto_id": "PROD_20261219_180800_571843",
+    "producto": "Vinipiel ",
+    "talla": "G",
+    "color": "Café ",
+    "cantidad": 1,
+    "precio_sugerido": 0.0,
+    "precio_venta": 430.0,
+    "categoria": "Chamarras",
+    "ubicacion_venta": "Vitrina"
   }
 ]
