@@ -14518,5 +14518,17 @@
     "precio_venta": 380.0,
     "categoria": "Chamarras",
     "ubicacion_venta": "Vitrina"
+  },
+  {
+    "fecha": "2026-12-19 20:12:59",
+    "producto_id": "PROD_20260930_152130_643823",
+    "producto": "Malboro",
+    "talla": "G",
+    "color": "Negro",
+    "cantidad": 1,
+    "precio_sugerido": 410.0,
+    "precio_venta": 380.0,
+    "categoria": "Chamarras",
+    "ubicacion_venta": "Vitrina"
   }
 ]
