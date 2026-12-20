@@ -7714,15 +7714,15 @@
         "color": "Negro",
         "stock": {
           "CH": {
-            "exhibido": 1,
+            "exhibido": 2,
             "bodega": 0
           },
           "M": {
-            "exhibido": 0,
+            "exhibido": 2,
             "bodega": 0
           },
           "G": {
-            "exhibido": 1,
+            "exhibido": 2,
             "bodega": 0
           },
           "XL": {
