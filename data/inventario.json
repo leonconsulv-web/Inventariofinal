@@ -3166,7 +3166,7 @@
         "color": "Azul marino",
         "stock": {
           "36": {
-            "exhibido": 0,
+            "exhibido": 1,
             "bodega": 0
           }
         }
@@ -3175,7 +3175,7 @@
         "color": "Gris medio",
         "stock": {
           "36": {
-            "exhibido": 2,
+            "exhibido": 3,
             "bodega": 0
           }
         }
@@ -3211,7 +3211,7 @@
         "color": "Cocoa",
         "stock": {
           "36": {
-            "exhibido": 2,
+            "exhibido": 3,
             "bodega": 0
           }
         }
@@ -3247,7 +3247,7 @@
         "color": "Arena",
         "stock": {
           "36": {
-            "exhibido": 2,
+            "exhibido": 3,
             "bodega": 0
           }
         }
@@ -3265,7 +3265,7 @@
         "color": "Caqui ",
         "stock": {
           "36": {
-            "exhibido": 1,
+            "exhibido": 2,
             "bodega": 0
           }
         }
