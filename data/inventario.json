@@ -5889,7 +5889,7 @@
             "bodega": 0
           },
           "G": {
-            "exhibido": 1,
+            "exhibido": 2,
             "bodega": 0
           }
         }
@@ -5902,7 +5902,7 @@
             "bodega": 0
           },
           "G": {
-            "exhibido": 1,
+            "exhibido": 2,
             "bodega": 0
           }
         }
@@ -6019,7 +6019,7 @@
             "bodega": 0
           },
           "G": {
-            "exhibido": 3,
+            "exhibido": 4,
             "bodega": 0
           }
         }
