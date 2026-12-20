@@ -14542,5 +14542,17 @@
     "precio_venta": 250.0,
     "categoria": "Chamarras",
     "ubicacion_venta": "Vitrina"
+  },
+  {
+    "fecha": "2026-12-19 20:15:10",
+    "producto_id": "PROD_20260803_201656_960630",
+    "producto": "Mezclilla chalecos",
+    "talla": "G",
+    "color": "Negro",
+    "cantidad": 1,
+    "precio_sugerido": 0.0,
+    "precio_venta": 280.0,
+    "categoria": "Chalecos",
+    "ubicacion_venta": "Vitrina"
   }
 ]
