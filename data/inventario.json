@@ -7941,7 +7941,7 @@
         "color": "Negro",
         "stock": {
           "S": {
-            "exhibido": 1,
+            "exhibido": 2,
             "bodega": 0
           },
           "M": {
@@ -7962,7 +7962,7 @@
         "color": "Camel",
         "stock": {
           "S": {
-            "exhibido": 0,
+            "exhibido": 1,
             "bodega": 0
           },
           "M": {
@@ -7983,7 +7983,7 @@
         "color": "Miel",
         "stock": {
           "S": {
-            "exhibido": 0,
+            "exhibido": 1,
             "bodega": 0
           },
           "M": {
