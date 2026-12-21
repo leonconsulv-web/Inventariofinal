@@ -14794,5 +14794,17 @@
     "precio_venta": 335.0,
     "categoria": "Suéteres",
     "ubicacion_venta": "Vitrina"
+  },
+  {
+    "fecha": "2026-12-20 18:38:50",
+    "producto_id": "PROD_20260801_223232_854995",
+    "producto": "Cuello redondo",
+    "talla": "UNITALLA",
+    "color": "Combinado ",
+    "cantidad": 1,
+    "precio_sugerido": 339.0,
+    "precio_venta": 335.0,
+    "categoria": "Suéteres",
+    "ubicacion_venta": "Vitrina"
   }
 ]
