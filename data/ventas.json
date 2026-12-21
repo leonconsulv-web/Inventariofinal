@@ -14662,5 +14662,17 @@
     "precio_venta": 135.0,
     "categoria": "Playeras",
     "ubicacion_venta": "Vitrina"
+  },
+  {
+    "fecha": "2026-12-20 18:17:27",
+    "producto_id": "PROD_20260918_164647_031852",
+    "producto": "Polo manga larga XL",
+    "talla": "XL",
+    "color": "Olivo ",
+    "cantidad": 1,
+    "precio_sugerido": 0.0,
+    "precio_venta": 198.0,
+    "categoria": "Playeras",
+    "ubicacion_venta": "Vitrina"
   }
 ]
