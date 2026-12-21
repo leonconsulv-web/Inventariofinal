@@ -14674,5 +14674,17 @@
     "precio_venta": 198.0,
     "categoria": "Playeras",
     "ubicacion_venta": "Vitrina"
+  },
+  {
+    "fecha": "2026-12-20 18:20:01",
+    "producto_id": "PROD_20260918_170924_479005",
+    "producto": "Pacorro chamarra",
+    "talla": "CH",
+    "color": "Negro",
+    "cantidad": 1,
+    "precio_sugerido": 369.0,
+    "precio_venta": 339.0,
+    "categoria": "Chamarras",
+    "ubicacion_venta": "Vitrina"
   }
 ]
