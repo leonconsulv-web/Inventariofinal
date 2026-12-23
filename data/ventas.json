@@ -14974,5 +14974,17 @@
     "precio_venta": 135.0,
     "categoria": "Playeras",
     "ubicacion_venta": "Vitrina"
+  },
+  {
+    "fecha": "2026-12-22 18:42:30",
+    "producto_id": "PROD_20261116_124227_091684",
+    "producto": "Pacorro gamusa ",
+    "talla": "UNITALLA",
+    "color": "Negro",
+    "cantidad": 1,
+    "precio_sugerido": 0.0,
+    "precio_venta": 370.0,
+    "categoria": "Chamarras",
+    "ubicacion_venta": "Vitrina"
   }
 ]
