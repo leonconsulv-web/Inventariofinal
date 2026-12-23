@@ -15022,5 +15022,17 @@
     "precio_venta": 275.0,
     "categoria": "Chamarras",
     "ubicacion_venta": "Vitrina"
+  },
+  {
+    "fecha": "2026-12-22 18:52:18",
+    "producto_id": "AP_20261222_185218",
+    "producto": "📑 Anticipo Apartado: Vinipiel  (1 pza) - Café  - Talla XG (Abel palacios)",
+    "talla": "XG",
+    "color": "Café ",
+    "cantidad": 1,
+    "precio_sugerido": 100.0,
+    "precio_venta": 100.0,
+    "categoria": "Apartados",
+    "ubicacion_venta": "Anticipo (Restan $330.00)"
   }
 ]
