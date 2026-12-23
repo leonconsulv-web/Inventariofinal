@@ -15718,5 +15718,17 @@
     "precio_venta": 430.0,
     "categoria": "Chamarras",
     "ubicacion_venta": "Vitrina"
+  },
+  {
+    "fecha": "2026-12-23 13:37:48",
+    "producto_id": "PROD_20261021_161737_316546",
+    "producto": "Ether",
+    "talla": "G",
+    "color": "Petróleo ",
+    "cantidad": 1,
+    "precio_sugerido": 0.0,
+    "precio_venta": 450.0,
+    "categoria": "Chamarras",
+    "ubicacion_venta": "Vitrina"
   }
 ]
