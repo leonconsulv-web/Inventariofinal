@@ -15562,5 +15562,17 @@
     "precio_venta": 100.0,
     "categoria": "Apartados",
     "ubicacion_venta": "Anticipo (Restan $249.00)"
+  },
+  {
+    "fecha": "2026-12-22 19:58:51",
+    "producto_id": "PROD_20261126_165218_058934",
+    "producto": "Mezclilla con forro",
+    "talla": "S",
+    "color": "Gris",
+    "cantidad": 1,
+    "precio_sugerido": 0.0,
+    "precio_venta": 445.0,
+    "categoria": "Chamarras",
+    "ubicacion_venta": "Vitrina"
   }
 ]
