@@ -368,5 +368,15 @@
     "abonado": 100.0,
     "restante": 330.0,
     "estado": "Pendiente"
+  },
+  {
+    "id": "AP_20261222_195745",
+    "fecha": "2026-12-22 19:57:45",
+    "cliente": "Irene Salvador ",
+    "concepto": "Mezclilla chalecos (1 pza) - Negro - Talla G",
+    "total": 349.0,
+    "abonado": 100.0,
+    "restante": 249.0,
+    "estado": "Pendiente"
   }
 ]
