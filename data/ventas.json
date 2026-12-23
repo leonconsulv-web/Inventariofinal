@@ -15190,5 +15190,17 @@
     "precio_venta": 170.0,
     "categoria": "Playeras",
     "ubicacion_venta": "Vitrina"
+  },
+  {
+    "fecha": "2026-12-22 19:15:57",
+    "producto_id": "PROD_20260804_170549_699167",
+    "producto": "Sacos",
+    "talla": "38",
+    "color": "Negro ",
+    "cantidad": 1,
+    "precio_sugerido": 690.0,
+    "precio_venta": 690.0,
+    "categoria": "Sacos",
+    "ubicacion_venta": "Vitrina"
   }
 ]
