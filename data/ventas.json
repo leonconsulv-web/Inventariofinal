@@ -15682,5 +15682,17 @@
     "precio_venta": 220.0,
     "categoria": "Camisas",
     "ubicacion_venta": "Vitrina"
+  },
+  {
+    "fecha": "2026-12-23 13:34:04",
+    "producto_id": "PROD_20260930_152442_284172",
+    "producto": "Calvin Gamusa",
+    "talla": "S",
+    "color": "Verde",
+    "cantidad": 1,
+    "precio_sugerido": 410.0,
+    "precio_venta": 0.0,
+    "categoria": "Chamarras",
+    "ubicacion_venta": "Vitrina"
   }
 ]
