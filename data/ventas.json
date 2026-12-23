@@ -15202,5 +15202,17 @@
     "precio_venta": 690.0,
     "categoria": "Sacos",
     "ubicacion_venta": "Vitrina"
+  },
+  {
+    "fecha": "2026-12-22 19:19:03",
+    "producto_id": "PROD_20260918_170924_479005",
+    "producto": "Pacorro chamarra",
+    "talla": "M",
+    "color": "Abrigo Gris",
+    "cantidad": 1,
+    "precio_sugerido": 369.0,
+    "precio_venta": 390.0,
+    "categoria": "Chamarras",
+    "ubicacion_venta": "Vitrina"
   }
 ]
