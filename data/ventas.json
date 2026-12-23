@@ -14938,5 +14938,17 @@
     "precio_venta": 135.0,
     "categoria": "Playeras",
     "ubicacion_venta": "Vitrina"
+  },
+  {
+    "fecha": "2026-12-22 18:35:20",
+    "producto_id": "PROD_20260801_173717_984714",
+    "producto": "Manga corta",
+    "talla": "M",
+    "color": "Varios",
+    "cantidad": 1,
+    "precio_sugerido": 159.0,
+    "precio_venta": 150.0,
+    "categoria": "Camisas",
+    "ubicacion_venta": "Vitrina"
   }
 ]
