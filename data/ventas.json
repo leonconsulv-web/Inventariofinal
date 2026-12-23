@@ -15370,5 +15370,17 @@
     "precio_venta": 220.0,
     "categoria": "Camisas",
     "ubicacion_venta": "Vitrina"
+  },
+  {
+    "fecha": "2026-12-22 19:32:21",
+    "producto_id": "PROD_20260803_202815_331728",
+    "producto": "Mezclilla",
+    "talla": "S",
+    "color": "Negro",
+    "cantidad": 1,
+    "precio_sugerido": 389.0,
+    "precio_venta": 389.0,
+    "categoria": "Chamarras",
+    "ubicacion_venta": "Vitrina"
   }
 ]
