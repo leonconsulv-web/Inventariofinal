@@ -15394,5 +15394,17 @@
     "precio_venta": 220.0,
     "categoria": "Camisas",
     "ubicacion_venta": "Vitrina"
+  },
+  {
+    "fecha": "2026-12-22 19:36:50",
+    "producto_id": "PROD_20260804_020339_350633",
+    "producto": "Pedrería",
+    "talla": "M",
+    "color": "Negro",
+    "cantidad": 1,
+    "precio_sugerido": 159.0,
+    "precio_venta": 149.0,
+    "categoria": "Playeras",
+    "ubicacion_venta": "Vitrina"
   }
 ]
