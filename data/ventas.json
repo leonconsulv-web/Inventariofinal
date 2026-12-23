@@ -15322,5 +15322,17 @@
     "precio_venta": 270.0,
     "categoria": "Jeans",
     "ubicacion_venta": "Vitrina"
+  },
+  {
+    "fecha": "2026-12-22 19:27:00",
+    "producto_id": "PROD_20261219_180800_571843",
+    "producto": "Vinipiel ",
+    "talla": "G",
+    "color": "Negro",
+    "cantidad": 1,
+    "precio_sugerido": 0.0,
+    "precio_venta": 400.0,
+    "categoria": "Chamarras",
+    "ubicacion_venta": "Vitrina"
   }
 ]
