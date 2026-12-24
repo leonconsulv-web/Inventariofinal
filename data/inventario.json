@@ -1514,7 +1514,7 @@
         "color": "Beige",
         "stock": {
           "CH": {
-            "exhibido": 2,
+            "exhibido": 4,
             "bodega": 0
           },
           "M": {
@@ -1535,7 +1535,7 @@
         "color": "Oxford",
         "stock": {
           "CH": {
-            "exhibido": 1,
+            "exhibido": 2,
             "bodega": 0
           },
           "M": {
