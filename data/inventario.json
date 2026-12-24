@@ -9157,5 +9157,87 @@
         }
       }
     ]
+  },
+  {
+    "ID": "PROD_20261223_211535_252425",
+    "Categoria": "Chalecos",
+    "Producto": "Niño",
+    "Precio_Sugerido": 0.0,
+    "Precio_Venta": 0.0,
+    "Tallas": [
+      "10",
+      "14",
+      "16"
+    ],
+    "Variantes": [
+      {
+        "color": "Negro",
+        "stock": {
+          "10": {
+            "exhibido": 1,
+            "bodega": 0
+          },
+          "14": {
+            "exhibido": 0,
+            "bodega": 0
+          },
+          "16": {
+            "exhibido": 0,
+            "bodega": 0
+          }
+        }
+      },
+      {
+        "color": "Petróleo ",
+        "stock": {
+          "10": {
+            "exhibido": 1,
+            "bodega": 0
+          },
+          "14": {
+            "exhibido": 0,
+            "bodega": 0
+          },
+          "16": {
+            "exhibido": 0,
+            "bodega": 0
+          }
+        }
+      },
+      {
+        "color": "Rojo",
+        "stock": {
+          "10": {
+            "exhibido": 0,
+            "bodega": 0
+          },
+          "14": {
+            "exhibido": 1,
+            "bodega": 0
+          },
+          "16": {
+            "exhibido": 0,
+            "bodega": 0
+          }
+        }
+      },
+      {
+        "color": "Gris ",
+        "stock": {
+          "10": {
+            "exhibido": 0,
+            "bodega": 0
+          },
+          "14": {
+            "exhibido": 0,
+            "bodega": 0
+          },
+          "16": {
+            "exhibido": 1,
+            "bodega": 0
+          }
+        }
+      }
+    ]
   }
 ]
