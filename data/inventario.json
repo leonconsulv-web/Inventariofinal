@@ -7193,10 +7193,10 @@
         }
       },
       {
-        "color": "Color #9",
+        "color": "Oxford",
         "stock": {
           "M": {
-            "exhibido": 0,
+            "exhibido": 1,
             "bodega": 0
           },
           "G": {
