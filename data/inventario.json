@@ -7131,7 +7131,7 @@
         "color": "Verde cemento",
         "stock": {
           "M": {
-            "exhibido": 0,
+            "exhibido": 1,
             "bodega": 0
           },
           "G": {
@@ -7157,7 +7157,7 @@
         "color": "Negra",
         "stock": {
           "M": {
-            "exhibido": 0,
+            "exhibido": 1,
             "bodega": 0
           },
           "G": {
@@ -7180,7 +7180,20 @@
         }
       },
       {
-        "color": "Color #8",
+        "color": "Marino",
+        "stock": {
+          "M": {
+            "exhibido": 1,
+            "bodega": 0
+          },
+          "G": {
+            "exhibido": 1,
+            "bodega": 0
+          }
+        }
+      },
+      {
+        "color": "Color #9",
         "stock": {
           "M": {
             "exhibido": 0,
