@@ -15970,5 +15970,17 @@
     "precio_venta": 220.0,
     "categoria": "Camisas",
     "ubicacion_venta": "Vitrina"
+  },
+  {
+    "fecha": "2026-12-24 19:32:25",
+    "producto_id": "AP_20261201_145053",
+    "producto": "💵 Abono Apartado: Mezclilla con forro (1 pza) - Negro - Talla M (Claudia Molina )",
+    "talla": "-",
+    "color": "-",
+    "cantidad": 1,
+    "precio_sugerido": 280.0,
+    "precio_venta": 280.0,
+    "categoria": "Apartados",
+    "ubicacion_venta": "Abono (Restan $0.00)"
   }
 ]
