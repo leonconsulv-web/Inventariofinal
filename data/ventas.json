@@ -16066,5 +16066,17 @@
     "precio_venta": 200.0,
     "categoria": "Camisas",
     "ubicacion_venta": "Vitrina"
+  },
+  {
+    "fecha": "2026-12-24 19:39:36",
+    "producto_id": "PROD_20260801_213034_736035",
+    "producto": "Vaquero",
+    "talla": "32",
+    "color": "Negro",
+    "cantidad": 1,
+    "precio_sugerido": 245.0,
+    "precio_venta": 235.0,
+    "categoria": "Jeans",
+    "ubicacion_venta": "Vitrina"
   }
 ]
