@@ -295,9 +295,9 @@
     "cliente": "Claudia Molina ",
     "concepto": "Ether (1 pza) - Negro - Talla M",
     "total": 510.0,
-    "abonado": 50.0,
-    "restante": 460.0,
-    "estado": "Pendiente"
+    "abonado": 510.0,
+    "restante": 0.0,
+    "estado": "Liquidado"
   },
   {
     "id": "AP_20261210_182452",
