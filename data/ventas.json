@@ -15898,5 +15898,17 @@
     "precio_venta": 299.0,
     "categoria": "Chalecos",
     "ubicacion_venta": "Vitrina"
+  },
+  {
+    "fecha": "2026-12-24 18:19:27",
+    "producto_id": "PROD_20260801_230412_019357",
+    "producto": "Sin botón",
+    "talla": "M",
+    "color": "Negro",
+    "cantidad": 1,
+    "precio_sugerido": 289.0,
+    "precio_venta": 295.0,
+    "categoria": "Chalecos",
+    "ubicacion_venta": "Vitrina"
   }
 ]
