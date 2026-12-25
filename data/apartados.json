@@ -305,9 +305,9 @@
     "cliente": "Leonardo Espinoza",
     "concepto": "Mezclilla con forro (1 pza) - Gris - Talla G",
     "total": 445.0,
-    "abonado": 150.0,
-    "restante": 295.0,
-    "estado": "Pendiente"
+    "abonado": 445.0,
+    "restante": 0.0,
+    "estado": "Liquidado"
   },
   {
     "id": "AP_20261211_162752",
