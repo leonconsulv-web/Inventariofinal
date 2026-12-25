@@ -15886,5 +15886,17 @@
     "precio_venta": 350.0,
     "categoria": "Playeras",
     "ubicacion_venta": "Vitrina"
+  },
+  {
+    "fecha": "2026-12-24 18:18:38",
+    "producto_id": "PROD_20261126_174024_725173",
+    "producto": "Chalecos",
+    "talla": "M",
+    "color": "Vino",
+    "cantidad": 1,
+    "precio_sugerido": 299.0,
+    "precio_venta": 299.0,
+    "categoria": "Chalecos",
+    "ubicacion_venta": "Vitrina"
   }
 ]
