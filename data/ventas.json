@@ -16186,5 +16186,17 @@
     "precio_venta": 269.0,
     "categoria": "Camisas",
     "ubicacion_venta": "Vitrina"
+  },
+  {
+    "fecha": "2026-12-24 19:47:02",
+    "producto_id": "PROD_20260918_170924_479005",
+    "producto": "Pacorro chamarra",
+    "talla": "G",
+    "color": "Abrigo azul marino ",
+    "cantidad": 1,
+    "precio_sugerido": 369.0,
+    "precio_venta": 349.0,
+    "categoria": "Chamarras",
+    "ubicacion_venta": "Vitrina"
   }
 ]
