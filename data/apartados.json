@@ -285,9 +285,9 @@
     "cliente": "Claudia Molina ",
     "concepto": "Mezclilla con forro (1 pza) - Negro - Talla M",
     "total": 430.0,
-    "abonado": 150.0,
-    "restante": 280.0,
-    "estado": "Pendiente"
+    "abonado": 430.0,
+    "restante": 0.0,
+    "estado": "Liquidado"
   },
   {
     "id": "AP_20261201_145306",
