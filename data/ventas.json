@@ -16330,5 +16330,17 @@
     "precio_venta": 270.0,
     "categoria": "Chamarras",
     "ubicacion_venta": "Vitrina"
+  },
+  {
+    "fecha": "2026-12-27 15:51:29",
+    "producto_id": "PROD_20260731_200228_133616",
+    "producto": "Polo XL",
+    "talla": "XG",
+    "color": "Vino",
+    "cantidad": 1,
+    "precio_sugerido": 170.0,
+    "precio_venta": 170.0,
+    "categoria": "Playeras",
+    "ubicacion_venta": "Vitrina"
   }
 ]
