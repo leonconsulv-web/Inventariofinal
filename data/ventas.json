@@ -16246,5 +16246,17 @@
     "precio_venta": 139.0,
     "categoria": "Playeras",
     "ubicacion_venta": "Vitrina"
+  },
+  {
+    "fecha": "2026-12-27 15:09:26",
+    "producto_id": "PROD_20261223_203223_657182",
+    "producto": "Waffle Tomy",
+    "talla": "M",
+    "color": "Negro",
+    "cantidad": 1,
+    "precio_sugerido": 255.0,
+    "precio_venta": 255.0,
+    "categoria": "Playeras",
+    "ubicacion_venta": "Vitrina"
   }
 ]
