@@ -17326,5 +17326,17 @@
     "precio_venta": 330.0,
     "categoria": "Apartados",
     "ubicacion_venta": "Abono (Restan $0.00)"
+  },
+  {
+    "fecha": "2026-12-28 13:22:36",
+    "producto_id": "PROD_20260930_152130_643823",
+    "producto": "Malboro",
+    "talla": "XG",
+    "color": "Camel",
+    "cantidad": 1,
+    "precio_sugerido": 410.0,
+    "precio_venta": 410.0,
+    "categoria": "Chamarras",
+    "ubicacion_venta": "Vitrina"
   }
 ]
