@@ -17122,5 +17122,17 @@
     "precio_venta": 275.0,
     "categoria": "Chamarras",
     "ubicacion_venta": "Vitrina"
+  },
+  {
+    "fecha": "2026-12-27 20:11:32",
+    "producto_id": "PROD_20260801_223232_854995",
+    "producto": "Cuello redondo",
+    "talla": "UNITALLA",
+    "color": "Navideño",
+    "cantidad": 1,
+    "precio_sugerido": 339.0,
+    "precio_venta": 200.0,
+    "categoria": "Suéteres",
+    "ubicacion_venta": "Vitrina"
   }
 ]
