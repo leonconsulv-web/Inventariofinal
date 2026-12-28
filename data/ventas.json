@@ -16846,5 +16846,17 @@
     "precio_venta": 275.0,
     "categoria": "Jeans",
     "ubicacion_venta": "Vitrina"
+  },
+  {
+    "fecha": "2026-12-27 18:41:43",
+    "producto_id": "AP_20261211_162752",
+    "producto": "💵 Abono Apartado: Jogger (2 pza) - Camuflaje - Talla 28 (Dulce)",
+    "talla": "-",
+    "color": "-",
+    "cantidad": 1,
+    "precio_sugerido": 50.0,
+    "precio_venta": 50.0,
+    "categoria": "Apartados",
+    "ubicacion_venta": "Abono (Restan $150.00)"
   }
 ]
