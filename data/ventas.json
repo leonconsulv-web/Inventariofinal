@@ -17038,5 +17038,17 @@
     "precio_venta": 430.0,
     "categoria": "Chamarras",
     "ubicacion_venta": "Vitrina"
+  },
+  {
+    "fecha": "2026-12-27 20:06:21",
+    "producto_id": "PROD_20260731_200228_133616",
+    "producto": "🔄 Cambio de Producto: Entregado (Polo XL (Shedron / Talla XG)) ➔ Devuelto (Polo (Shedron / Talla G))",
+    "talla": "XG",
+    "color": "Shedron",
+    "cantidad": 1,
+    "precio_sugerido": 35.0,
+    "precio_venta": 35.0,
+    "categoria": "Playeras",
+    "ubicacion_venta": "Diferencia: $35.00"
   }
 ]
