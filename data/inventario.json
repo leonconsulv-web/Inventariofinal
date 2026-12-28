@@ -7796,7 +7796,28 @@
         }
       },
       {
-        "color": "Color #10",
+        "color": "Miel",
+        "stock": {
+          "CH": {
+            "exhibido": 1,
+            "bodega": 0
+          },
+          "M": {
+            "exhibido": 1,
+            "bodega": 0
+          },
+          "G": {
+            "exhibido": 0,
+            "bodega": 0
+          },
+          "XL": {
+            "exhibido": 0,
+            "bodega": 0
+          }
+        }
+      },
+      {
+        "color": "Color #11",
         "stock": {
           "CH": {
             "exhibido": 0,
