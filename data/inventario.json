@@ -3854,7 +3854,7 @@
             "bodega": 0
           },
           "M": {
-            "exhibido": 6,
+            "exhibido": 7,
             "bodega": 0
           },
           "G": {
@@ -7196,7 +7196,7 @@
         "color": "Oxford",
         "stock": {
           "M": {
-            "exhibido": 1,
+            "exhibido": 0,
             "bodega": 0
           },
           "G": {
