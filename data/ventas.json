@@ -16642,5 +16642,17 @@
     "precio_venta": 410.0,
     "categoria": "Chamarras",
     "ubicacion_venta": "Vitrina"
+  },
+  {
+    "fecha": "2026-12-27 18:29:06",
+    "producto_id": "PROD_20261223_203223_657182",
+    "producto": "Waffle Tomy",
+    "talla": "S",
+    "color": "Crema ",
+    "cantidad": 1,
+    "precio_sugerido": 255.0,
+    "precio_venta": 255.0,
+    "categoria": "Playeras",
+    "ubicacion_venta": "Vitrina"
   }
 ]
