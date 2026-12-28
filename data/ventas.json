@@ -16750,5 +16750,17 @@
     "precio_venta": 135.0,
     "categoria": "Playeras",
     "ubicacion_venta": "Vitrina"
+  },
+  {
+    "fecha": "2026-12-27 18:34:59",
+    "producto_id": "PROD_20260803_195042_385394",
+    "producto": "Calvin permeable",
+    "talla": "G",
+    "color": "Azul marino",
+    "cantidad": 1,
+    "precio_sugerido": 410.0,
+    "precio_venta": 400.0,
+    "categoria": "Chamarras",
+    "ubicacion_venta": "Vitrina"
   }
 ]
