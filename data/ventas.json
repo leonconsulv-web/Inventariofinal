@@ -17098,5 +17098,17 @@
     "precio_venta": 255.0,
     "categoria": "Playeras",
     "ubicacion_venta": "Vitrina"
+  },
+  {
+    "fecha": "2026-12-27 20:10:13",
+    "producto_id": "PROD_20260801_215912_999189",
+    "producto": "🔄 Cambio de Talla/Color: Entregado (Cargo (Negro  / Talla 32)) ➔ Devuelto (Cargo (Caqui / Talla 30))",
+    "talla": "32",
+    "color": "Negro ",
+    "cantidad": 1,
+    "precio_sugerido": 0.0,
+    "precio_venta": 0.0,
+    "categoria": "Jeans",
+    "ubicacion_venta": "Cambio sin costo ($0.00)"
   }
 ]
