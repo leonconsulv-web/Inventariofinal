@@ -4106,7 +4106,7 @@
         "color": "Azul claro",
         "stock": {
           "28": {
-            "exhibido": 1,
+            "exhibido": 2,
             "bodega": 0
           },
           "30": {
@@ -4118,11 +4118,11 @@
             "bodega": 0
           },
           "34": {
-            "exhibido": 1,
+            "exhibido": 2,
             "bodega": 0
           },
           "36": {
-            "exhibido": 0,
+            "exhibido": 1,
             "bodega": 0
           }
         }
@@ -4131,7 +4131,7 @@
         "color": "Azul medio",
         "stock": {
           "28": {
-            "exhibido": 3,
+            "exhibido": 4,
             "bodega": 0
           },
           "30": {
@@ -4143,7 +4143,7 @@
             "bodega": 0
           },
           "34": {
-            "exhibido": 4,
+            "exhibido": 5,
             "bodega": 0
           },
           "36": {
@@ -4156,7 +4156,7 @@
         "color": "Azul oscuro",
         "stock": {
           "28": {
-            "exhibido": 2,
+            "exhibido": 3,
             "bodega": 0
           },
           "30": {
@@ -4168,11 +4168,11 @@
             "bodega": 0
           },
           "34": {
-            "exhibido": 2,
+            "exhibido": 3,
             "bodega": 0
           },
           "36": {
-            "exhibido": 0,
+            "exhibido": 1,
             "bodega": 0
           }
         }
@@ -4197,7 +4197,7 @@
             "bodega": 0
           },
           "36": {
-            "exhibido": 0,
+            "exhibido": 1,
             "bodega": 0
           }
         }
