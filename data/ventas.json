@@ -17626,5 +17626,17 @@
     "precio_venta": 0.0,
     "categoria": "Pantalones de vestir",
     "ubicacion_venta": "Cambio sin costo ($0.00)"
+  },
+  {
+    "fecha": "2026-12-28 17:44:22",
+    "producto_id": "PROD_20260731_200228_133616",
+    "producto": "🔄 Cambio de Producto: Entregado (Polo XL (Azul cielo / Talla XG)) ➔ Devuelto (Waffle (Acero / Talla XL))",
+    "talla": "XG",
+    "color": "Azul cielo",
+    "cantidad": 1,
+    "precio_sugerido": 0.0,
+    "precio_venta": 0.0,
+    "categoria": "Playeras",
+    "ubicacion_venta": "Cambio sin costo ($0.00)"
   }
 ]
