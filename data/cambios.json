@@ -397,5 +397,12 @@
     "entregado": "Polo XL (Shedron / Talla XG)",
     "diferencia": 35.0,
     "motivo": ""
+  },
+  {
+    "fecha": "2026-12-27 20:10:13",
+    "devuelto": "Cargo (Caqui / Talla 30)",
+    "entregado": "Cargo (Negro  / Talla 32)",
+    "diferencia": 0.0,
+    "motivo": ""
   }
 ]
