@@ -1367,7 +1367,7 @@
         "color": "Vino",
         "stock": {
           "CH": {
-            "exhibido": 2,
+            "exhibido": 3,
             "bodega": 0
           },
           "M": {
@@ -1388,7 +1388,7 @@
         "color": "Chocolate",
         "stock": {
           "CH": {
-            "exhibido": 1,
+            "exhibido": 2,
             "bodega": 0
           },
           "M": {
@@ -1430,7 +1430,7 @@
         "color": "Negro",
         "stock": {
           "CH": {
-            "exhibido": 3,
+            "exhibido": 4,
             "bodega": 0
           },
           "M": {
@@ -1451,7 +1451,7 @@
         "color": "Verde militar",
         "stock": {
           "CH": {
-            "exhibido": 1,
+            "exhibido": 2,
             "bodega": 0
           },
           "M": {
@@ -1514,7 +1514,7 @@
         "color": "Beige",
         "stock": {
           "CH": {
-            "exhibido": 4,
+            "exhibido": 5,
             "bodega": 0
           },
           "M": {
@@ -1556,7 +1556,7 @@
         "color": "Verde olivo",
         "stock": {
           "CH": {
-            "exhibido": 3,
+            "exhibido": 4,
             "bodega": 0
           },
           "M": {
@@ -1682,7 +1682,7 @@
         "color": "Azul marino ",
         "stock": {
           "CH": {
-            "exhibido": 1,
+            "exhibido": 2,
             "bodega": 0
           },
           "M": {
