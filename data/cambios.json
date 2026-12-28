@@ -411,5 +411,12 @@
     "entregado": "T30 (Petróleo  / Talla 30)",
     "diferencia": 0.0,
     "motivo": ""
+  },
+  {
+    "fecha": "2026-12-28 17:40:41",
+    "devuelto": "T30 (Petróleo  / Talla 30)",
+    "entregado": "T32 (Oxford / Talla 32)",
+    "diferencia": 0.0,
+    "motivo": ""
   }
 ]
