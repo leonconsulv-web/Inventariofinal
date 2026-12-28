@@ -375,8 +375,8 @@
     "cliente": "Irene Salvador ",
     "concepto": "Mezclilla chalecos (1 pza) - Negro - Talla G",
     "total": 349.0,
-    "abonado": 100.0,
-    "restante": 249.0,
-    "estado": "Pendiente"
+    "abonado": 349.0,
+    "restante": 0.0,
+    "estado": "Liquidado"
   }
 ]
