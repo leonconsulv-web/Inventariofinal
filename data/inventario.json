@@ -2542,7 +2542,7 @@
         "color": "Petróleo ",
         "stock": {
           "28": {
-            "exhibido": 1,
+            "exhibido": 2,
             "bodega": 0
           }
         }
@@ -2689,7 +2689,7 @@
         "color": "Petróleo ",
         "stock": {
           "30": {
-            "exhibido": 2,
+            "exhibido": 1,
             "bodega": 0
           }
         }
