@@ -16858,5 +16858,17 @@
     "precio_venta": 50.0,
     "categoria": "Apartados",
     "ubicacion_venta": "Abono (Restan $150.00)"
+  },
+  {
+    "fecha": "2026-12-27 18:44:55",
+    "producto_id": "PROD_20260804_000036_098761",
+    "producto": "🔄 Cambio de Producto: Entregado (Polo manga larga (Oxford / Talla M)) ➔ Devuelto (Camisa económica (Varios / Talla M))",
+    "talla": "M",
+    "color": "Oxford",
+    "cantidad": 1,
+    "precio_sugerido": 0.0,
+    "precio_venta": 0.0,
+    "categoria": "Playeras",
+    "ubicacion_venta": "Cambio sin costo ($0.00)"
   }
 ]
