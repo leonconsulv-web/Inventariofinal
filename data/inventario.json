@@ -7817,7 +7817,7 @@
         }
       },
       {
-        "color": "Color #11",
+        "color": "Cafe",
         "stock": {
           "CH": {
             "exhibido": 0,
@@ -7832,7 +7832,7 @@
             "bodega": 0
           },
           "XL": {
-            "exhibido": 0,
+            "exhibido": 1,
             "bodega": 0
           }
         }
