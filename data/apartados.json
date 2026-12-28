@@ -365,9 +365,9 @@
     "cliente": "Abel palacios",
     "concepto": "Vinipiel  (1 pza) - Café  - Talla XG",
     "total": 430.0,
-    "abonado": 100.0,
-    "restante": 330.0,
-    "estado": "Pendiente"
+    "abonado": 430.0,
+    "restante": 0.0,
+    "estado": "Liquidado"
   },
   {
     "id": "AP_20261222_195745",
