@@ -17386,5 +17386,17 @@
     "precio_venta": 159.0,
     "categoria": "Camisas",
     "ubicacion_venta": "Vitrina"
+  },
+  {
+    "fecha": "2026-12-28 13:27:09",
+    "producto_id": "PROD_20261223_203223_657182",
+    "producto": "Waffle Tomy",
+    "talla": "S",
+    "color": "Negro",
+    "cantidad": 1,
+    "precio_sugerido": 255.0,
+    "precio_venta": 255.0,
+    "categoria": "Playeras",
+    "ubicacion_venta": "Vitrina"
   }
 ]
