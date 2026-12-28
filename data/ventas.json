@@ -16630,5 +16630,17 @@
     "precio_venta": 275.0,
     "categoria": "Jeans",
     "ubicacion_venta": "Vitrina"
+  },
+  {
+    "fecha": "2026-12-27 18:28:37",
+    "producto_id": "PROD_20260803_195042_385394",
+    "producto": "Calvin permeable",
+    "talla": "M",
+    "color": "Azul marino",
+    "cantidad": 1,
+    "precio_sugerido": 410.0,
+    "precio_venta": 410.0,
+    "categoria": "Chamarras",
+    "ubicacion_venta": "Vitrina"
   }
 ]
