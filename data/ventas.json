@@ -17338,5 +17338,17 @@
     "precio_venta": 410.0,
     "categoria": "Chamarras",
     "ubicacion_venta": "Vitrina"
+  },
+  {
+    "fecha": "2026-12-28 13:23:22",
+    "producto_id": "AP_20261222_195745",
+    "producto": "💵 Abono Apartado: Mezclilla chalecos (1 pza) - Negro - Talla G (Irene Salvador )",
+    "talla": "-",
+    "color": "-",
+    "cantidad": 1,
+    "precio_sugerido": 249.0,
+    "precio_venta": 249.0,
+    "categoria": "Apartados",
+    "ubicacion_venta": "Abono (Restan $0.00)"
   }
 ]
