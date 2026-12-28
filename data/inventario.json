@@ -2689,7 +2689,7 @@
         "color": "Petróleo ",
         "stock": {
           "30": {
-            "exhibido": 0,
+            "exhibido": 1,
             "bodega": 0
           }
         }
@@ -2827,7 +2827,7 @@
         "color": "Oxford",
         "stock": {
           "32": {
-            "exhibido": 1,
+            "exhibido": 0,
             "bodega": 0
           }
         }
@@ -2899,7 +2899,7 @@
         "color": "Negro",
         "stock": {
           "32": {
-            "exhibido": 2,
+            "exhibido": 0,
             "bodega": 0
           }
         }
