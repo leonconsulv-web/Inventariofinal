@@ -17830,5 +17830,17 @@
     "precio_venta": 210.0,
     "categoria": "Jeans",
     "ubicacion_venta": "Vitrina"
+  },
+  {
+    "fecha": "2026-12-29 14:30:55",
+    "producto_id": "PROD_20260801_222250_362647",
+    "producto": "De color",
+    "talla": "G",
+    "color": "Azul marino",
+    "cantidad": 1,
+    "precio_sugerido": 95.0,
+    "precio_venta": 100.0,
+    "categoria": "Playeras",
+    "ubicacion_venta": "Vitrina"
   }
 ]
