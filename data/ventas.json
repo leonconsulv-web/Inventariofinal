@@ -17926,5 +17926,17 @@
     "precio_venta": 220.0,
     "categoria": "Pantalones de vestir",
     "ubicacion_venta": "Vitrina"
+  },
+  {
+    "fecha": "2026-12-29 14:46:21",
+    "producto_id": "PROD_20260930_152442_284172",
+    "producto": "Calvin Gamusa",
+    "talla": "XG",
+    "color": "Chocolate ",
+    "cantidad": 1,
+    "precio_sugerido": 410.0,
+    "precio_venta": 479.0,
+    "categoria": "Chamarras",
+    "ubicacion_venta": "Vitrina"
   }
 ]
