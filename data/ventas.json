@@ -18010,5 +18010,17 @@
     "precio_venta": 479.0,
     "categoria": "Chamarras",
     "ubicacion_venta": "Vitrina"
+  },
+  {
+    "fecha": "2026-12-29 14:54:17",
+    "producto_id": "PROD_20260918_170924_479005",
+    "producto": "Pacorro chamarra",
+    "talla": "M",
+    "color": "Petróleo ",
+    "cantidad": 1,
+    "precio_sugerido": 369.0,
+    "precio_venta": 390.0,
+    "categoria": "Chamarras",
+    "ubicacion_venta": "Vitrina"
   }
 ]
