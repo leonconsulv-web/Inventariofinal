@@ -17650,5 +17650,17 @@
     "precio_venta": 390.0,
     "categoria": "Chamarras",
     "ubicacion_venta": "Vitrina"
+  },
+  {
+    "fecha": "2026-12-29 13:48:21",
+    "producto_id": "PROD_20260804_000036_098761",
+    "producto": "Polo manga larga",
+    "talla": "G",
+    "color": "Azul petróleo ",
+    "cantidad": 1,
+    "precio_sugerido": 199.0,
+    "precio_venta": 199.0,
+    "categoria": "Playeras",
+    "ubicacion_venta": "Vitrina"
   }
 ]
