@@ -17638,5 +17638,17 @@
     "precio_venta": 0.0,
     "categoria": "Playeras",
     "ubicacion_venta": "Cambio sin costo ($0.00)"
+  },
+  {
+    "fecha": "2026-12-29 13:46:52",
+    "producto_id": "PROD_20260918_170924_479005",
+    "producto": "Pacorro chamarra",
+    "talla": "M",
+    "color": "Verde",
+    "cantidad": 1,
+    "precio_sugerido": 369.0,
+    "precio_venta": 390.0,
+    "categoria": "Chamarras",
+    "ubicacion_venta": "Vitrina"
   }
 ]
