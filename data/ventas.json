@@ -17974,5 +17974,17 @@
     "precio_venta": 135.0,
     "categoria": "Playeras",
     "ubicacion_venta": "Vitrina"
+  },
+  {
+    "fecha": "2026-12-29 14:51:03",
+    "producto_id": "PROD_20260801_224623_542700",
+    "producto": "Cierre completo",
+    "talla": "M",
+    "color": "Petroleo",
+    "cantidad": 1,
+    "precio_sugerido": 339.0,
+    "precio_venta": 320.0,
+    "categoria": "Suéteres",
+    "ubicacion_venta": "Vitrina"
   }
 ]
