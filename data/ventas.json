@@ -17986,5 +17986,17 @@
     "precio_venta": 320.0,
     "categoria": "Suéteres",
     "ubicacion_venta": "Vitrina"
+  },
+  {
+    "fecha": "2026-12-29 14:51:53",
+    "producto_id": "PROD_20260930_152442_284172",
+    "producto": "Calvin Gamusa",
+    "talla": "XG",
+    "color": "Azul marino ",
+    "cantidad": 1,
+    "precio_sugerido": 410.0,
+    "precio_venta": 478.0,
+    "categoria": "Chamarras",
+    "ubicacion_venta": "Vitrina"
   }
 ]
