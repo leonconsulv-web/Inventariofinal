@@ -17998,5 +17998,17 @@
     "precio_venta": 478.0,
     "categoria": "Chamarras",
     "ubicacion_venta": "Vitrina"
+  },
+  {
+    "fecha": "2026-12-29 14:52:42",
+    "producto_id": "PROD_20260930_152442_284172",
+    "producto": "Calvin Gamusa",
+    "talla": "XG",
+    "color": "Gris",
+    "cantidad": 1,
+    "precio_sugerido": 410.0,
+    "precio_venta": 479.0,
+    "categoria": "Chamarras",
+    "ubicacion_venta": "Vitrina"
   }
 ]
