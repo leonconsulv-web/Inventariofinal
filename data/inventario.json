@@ -1430,7 +1430,7 @@
         "color": "Negro",
         "stock": {
           "CH": {
-            "exhibido": 3,
+            "exhibido": 4,
             "bodega": 0
           },
           "M": {
@@ -1686,7 +1686,7 @@
             "bodega": 0
           },
           "M": {
-            "exhibido": 1,
+            "exhibido": 0,
             "bodega": 0
           },
           "G": {
