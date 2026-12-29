@@ -18058,5 +18058,17 @@
     "precio_venta": 298.0,
     "categoria": "Pantalones de vestir",
     "ubicacion_venta": "Vitrina"
+  },
+  {
+    "fecha": "2026-12-29 14:58:46",
+    "producto_id": "AP_20261229_145846",
+    "producto": "📑 Anticipo Apartado: Ether fury (1 pza) - Gris  - Talla CH (Ángel Ortega )",
+    "talla": "CH",
+    "color": "Gris ",
+    "cantidad": 1,
+    "precio_sugerido": 50.0,
+    "precio_venta": 50.0,
+    "categoria": "Apartados",
+    "ubicacion_venta": "Anticipo (Restan $419.00)"
   }
 ]
