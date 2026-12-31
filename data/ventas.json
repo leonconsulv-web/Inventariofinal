@@ -18298,5 +18298,17 @@
     "precio_venta": 240.0,
     "categoria": "Playeras",
     "ubicacion_venta": "Vitrina"
+  },
+  {
+    "fecha": "2026-12-30 20:20:21",
+    "producto_id": "PROD_20261223_203223_657182",
+    "producto": "Waffle Tomy",
+    "talla": "XG",
+    "color": "Negro",
+    "cantidad": 1,
+    "precio_sugerido": 255.0,
+    "precio_venta": 240.0,
+    "categoria": "Playeras",
+    "ubicacion_venta": "Vitrina"
   }
 ]
