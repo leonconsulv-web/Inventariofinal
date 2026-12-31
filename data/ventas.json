@@ -18094,5 +18094,17 @@
     "precio_venta": 150.0,
     "categoria": "Playeras",
     "ubicacion_venta": "Vitrina"
+  },
+  {
+    "fecha": "2026-12-30 19:10:07",
+    "producto_id": "PROD_20260919_230224_850455",
+    "producto": "Deportiva manga larga",
+    "talla": "XG",
+    "color": "Verde",
+    "cantidad": 1,
+    "precio_sugerido": 0.0,
+    "precio_venta": 180.0,
+    "categoria": "Playeras",
+    "ubicacion_venta": "Vitrina"
   }
 ]
