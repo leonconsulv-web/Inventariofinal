@@ -18226,5 +18226,17 @@
     "precio_venta": 0.0,
     "categoria": "Pantalones de vestir",
     "ubicacion_venta": "Vitrina"
+  },
+  {
+    "fecha": "2026-12-30 20:16:26",
+    "producto_id": "PROD_20261126_165218_058934",
+    "producto": "🔄 Cambio de Producto: Entregado (Mezclilla con forro (Azul / Talla M)) ➔ Devuelto (Malboro (Negro / Talla S))",
+    "talla": "M",
+    "color": "Azul",
+    "cantidad": 1,
+    "precio_sugerido": 0.0,
+    "precio_venta": 35.0,
+    "categoria": "Chamarras",
+    "ubicacion_venta": "Diferencia: $35.00"
   }
 ]
