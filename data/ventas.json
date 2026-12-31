@@ -18466,5 +18466,17 @@
     "precio_venta": 269.0,
     "categoria": "Pantalones de vestir",
     "ubicacion_venta": "Vitrina"
+  },
+  {
+    "fecha": "2026-12-31 13:09:33",
+    "producto_id": "PROD_20260918_170924_479005",
+    "producto": "Pacorro chamarra",
+    "talla": "G",
+    "color": "Negro",
+    "cantidad": 1,
+    "precio_sugerido": 369.0,
+    "precio_venta": 380.0,
+    "categoria": "Chamarras",
+    "ubicacion_venta": "Vitrina"
   }
 ]
