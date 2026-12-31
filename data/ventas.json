@@ -18286,5 +18286,17 @@
     "precio_venta": 245.0,
     "categoria": "Jeans",
     "ubicacion_venta": "Vitrina"
+  },
+  {
+    "fecha": "2026-12-30 20:19:56",
+    "producto_id": "PROD_20261223_203223_657182",
+    "producto": "Waffle Tomy",
+    "talla": "XG",
+    "color": "Crema ",
+    "cantidad": 1,
+    "precio_sugerido": 255.0,
+    "precio_venta": 240.0,
+    "categoria": "Playeras",
+    "ubicacion_venta": "Vitrina"
   }
 ]
