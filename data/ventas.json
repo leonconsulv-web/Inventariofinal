@@ -18634,5 +18634,17 @@
     "precio_venta": 295.0,
     "categoria": "Chalecos",
     "ubicacion_venta": "Vitrina"
+  },
+  {
+    "fecha": "2026-12-31 19:42:43",
+    "producto_id": "PROD_20260803_200302_707583",
+    "producto": "Ether fury",
+    "talla": "M",
+    "color": "Roja",
+    "cantidad": 1,
+    "precio_sugerido": 469.0,
+    "precio_venta": 499.0,
+    "categoria": "Chamarras",
+    "ubicacion_venta": "Vitrina"
   }
 ]
