@@ -18730,5 +18730,17 @@
     "precio_venta": 510.0,
     "categoria": "Chamarras",
     "ubicacion_venta": "Vitrina"
+  },
+  {
+    "fecha": "2026-12-31 19:51:22",
+    "producto_id": "PROD_20261021_161737_316546",
+    "producto": "Ether",
+    "talla": "XG",
+    "color": "Negro",
+    "cantidad": 1,
+    "precio_sugerido": 0.0,
+    "precio_venta": 545.0,
+    "categoria": "Chamarras",
+    "ubicacion_venta": "Vitrina"
   }
 ]
